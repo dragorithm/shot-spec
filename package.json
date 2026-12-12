@@ -10,7 +10,8 @@
   "scripts": {
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "spellcheck": "cspell --no-progress \"**/*.md\""
+    "spellcheck": "cspell --no-progress \"**/*.md\"",
+    "linkcheck": "lychee --no-progress ."
   },
   "devDependencies": {
     "cspell": "^10.7.0",
