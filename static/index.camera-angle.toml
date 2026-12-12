@@ -1,46 +1,46 @@
-['half-dragon.1.el']
+['half-dragon.el']
 id = 1
 displayName = 'half-dragon eye-level view'
 source = ['origin/half-dragon']
 localPath = 'static/camera-angle/half-dragon.1.el.png'
 
-['half-dragon.2.ha']
+['half-dragon.ha']
 id = 2
 displayName = 'half-dragon high-angle view'
 source = ['origin/half-dragon']
 localPath = 'static/camera-angle/half-dragon.2.ha.png'
 
-['half-dragon.3.td']
+['half-dragon.td']
 id = 3
 displayName = 'half-dragon top-down view'
 source = ['origin/half-dragon']
 localPath = 'static/camera-angle/half-dragon.3.td.png'
 
-['half-dragon.4.la']
+['half-dragon.la']
 id = 4
 displayName = 'half-dragon low-angle view'
 source = ['origin/half-dragon']
 localPath = 'static/camera-angle/half-dragon.4.la.png'
 
-['half-dragon.5.wv']
+['half-dragon.wv']
 id = 5
 displayName = "half-dragon worm's-eye view"
 source = ['origin/half-dragon']
 localPath = 'static/camera-angle/half-dragon.5.wv.png'
 
-['half-dragon.6.da']
+['half-dragon.da']
 id = 6
 displayName = 'half-dragon dutch angle'
 source = ['origin/half-dragon']
 localPath = 'static/camera-angle/half-dragon.6.da.png'
 
-['staff.1.ha']
+['staff.ha']
 id = 1
 displayName = 'staff high-angle view'
 source = ['origin/staff']
 localPath = 'static/camera-angle/staff.1.ha.png'
 
-['staff.2.da']
+['staff.da']
 id = 2
 displayName = 'staff dutch angle'
 source = ['origin/staff']
