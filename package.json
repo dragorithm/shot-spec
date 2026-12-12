@@ -1,0 +1,19 @@
+{
+  "name": "storyboard",
+  "private": true,
+  "type": "module",
+  "license": "CC-BY-4.0",
+  "packageManager": "pnpm@12.29.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "spellcheck": "cspell --no-progress \"**/*.md\""
+  },
+  "devDependencies": {
+    "cspell": "^10.7.0",
+    "prettier": "^3.10.2"
+  }
+}

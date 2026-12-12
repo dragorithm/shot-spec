@@ -1,0 +1,9 @@
+# Project dependencies installed by pnpm
+node_modules/
+
+# Managed by pnpm
+pnpm-lock.yaml
+
+# CC BY 4.0 legal code, quoted verbatim from the official
+# legalcode.txt. Reformatting would break the verbatim guarantee.
+COPYING

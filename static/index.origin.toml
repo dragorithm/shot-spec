@@ -1,0 +1,17 @@
+[half-dragon]
+author = 'JoshMckay; original art by Charles Gabriel'
+source = 'https://opengameart.org/content/half-dragon-16x18'
+copying = 'License: CC BY 3.0 — https://creativecommons.org/licenses/by/3.0/'
+authorLink = 'https://opengameart.org/users/joshmckay'
+attribution = 'Original Art by Charles Gabriel for OpenGameArt.org'
+changes = 'AI-generated adaptations based on the original artwork.'
+localPath = 'static/origin/dragon-kin-16x18_0.png'
+
+[staff]
+author = 'Ironthunder'
+source = 'https://opengameart.org/content/staff-2'
+copying = 'License: CC BY 3.0 — https://creativecommons.org/licenses/by/3.0/'
+authorLink = 'https://opengameart.org/users/ironthunder'
+attribution = 'Staff by Ironthunder'
+changes = 'AI-generated adaptations based on the original artwork.'
+localPath = 'static/origin/41_polearm_purple_energy.jpg'
