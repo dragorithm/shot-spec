@@ -2,7 +2,7 @@
   "name": "storyboard",
   "private": true,
   "type": "module",
-  "license": "CC-BY-4.0",
+  "license": "Apache-2.0",
   "packageManager": "pnpm@12.29.0",
   "engines": {
     "node": ">=22"

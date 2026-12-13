@@ -7,3 +7,7 @@ pnpm-lock.yaml
 # CC BY 4.0 legal code, quoted verbatim from the official
 # legalcode.txt. Reformatting would break the verbatim guarantee.
 COPYING
+
+# Apache 2.0 legal text, quoted verbatim from the official
+# LICENSE-2.0.txt. Reformatting would break the verbatim guarantee.
+LICENSE-APACHE
