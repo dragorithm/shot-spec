@@ -15,3 +15,11 @@ authorLink = 'https://opengameart.org/users/ironthunder'
 attribution = 'Staff by Ironthunder'
 changes = 'AI-generated adaptations based on the original artwork.'
 localPath = 'static/origin/41_polearm_purple_energy.jpg'
+
+[forest]
+author = 'Julien Jorge'
+source = 'https://opengameart.org/content/large-forest-background'
+copying = 'License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/'
+attribution = 'copyright 2012-2013 Julien Jorge <julien.jorge@stuff-o-matic.com>'
+changes = 'AI-generated adaptations based on the original artwork.'
+localPath = 'static/origin/forest-background.png'

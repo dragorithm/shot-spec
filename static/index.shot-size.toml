@@ -1,0 +1,47 @@
+['half-dragon.1.els']
+id = 1
+displayName = 'half-dragon extreme long shot'
+source = ['origin/forest', 'origin/half-dragon']
+localPath = 'static/shot-size/half-dragon.1.els.png'
+
+['half-dragon.2.ls']
+id = 2
+displayName = 'half-dragon long shot'
+source = ['origin/forest', 'origin/half-dragon']
+localPath = 'static/shot-size/half-dragon.2.ls.png'
+
+['half-dragon.3.fs']
+id = 3
+displayName = 'half-dragon full shot'
+source = ['origin/forest', 'origin/half-dragon']
+localPath = 'static/shot-size/half-dragon.3.fs.png'
+
+['half-dragon.4.mls']
+id = 4
+displayName = 'half-dragon medium long shot'
+source = ['origin/forest', 'origin/half-dragon']
+localPath = 'static/shot-size/half-dragon.4.mls.png'
+
+['half-dragon.5.ms']
+id = 5
+displayName = 'half-dragon medium shot'
+source = ['origin/forest', 'origin/half-dragon']
+localPath = 'static/shot-size/half-dragon.5.ms.png'
+
+['half-dragon.6.mcu']
+id = 6
+displayName = 'half-dragon medium close-up'
+source = ['origin/forest', 'origin/half-dragon']
+localPath = 'static/shot-size/half-dragon.6.mcu.png'
+
+['half-dragon.7.cu']
+id = 7
+displayName = 'half-dragon close-up'
+source = ['origin/forest', 'origin/half-dragon']
+localPath = 'static/shot-size/half-dragon.7.cu.png'
+
+['half-dragon.8.ecu']
+id = 8
+displayName = 'half-dragon extreme close-up'
+source = ['origin/half-dragon']
+localPath = 'static/shot-size/half-dragon.8.ecu.png'
