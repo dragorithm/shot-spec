@@ -1,0 +1,261 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 480 220"
+    width="480"
+    height="220"
+>
+    
+    <defs>
+        <style>
+    .math {
+        font-family:
+            "Latin Modern Math",
+            "STIX Two Math",
+            "Times New Roman",
+            serif;
+        font-style: italic;
+        font-size: 10.5px;
+        fill: #4a5160;
+    }
+
+    .upright {
+        font-style: normal;
+    }
+
+    .axis {
+        stroke: #c6ccd4;
+        stroke-width: 1;
+        fill: none;
+    }
+
+    .cone {
+        stroke: #ff7a59;
+        stroke-width: 1.1;
+        fill: #ff7a59;
+        fill-opacity: 0.07;
+    }
+
+    .cam {
+        fill: #4c566a;
+    }
+
+    .obj {
+        fill: #9aa4b2;
+    }
+
+    .arc {
+        stroke: #7aa7ff;
+        stroke-width: 1.1;
+        fill: none;
+    }
+
+    .ghost,
+    .ghost * {
+        fill: none;
+        stroke: #c6ccd4;
+        stroke-width: 1;
+        stroke-dasharray: 4 3;
+    }
+</style>
+
+        <marker
+            id="push-in-dim"
+            viewBox="0 0 10 10"
+            refX="8.5"
+            refY="5"
+            markerWidth="6"
+            markerHeight="6"
+            orient="auto-start-reverse"
+        >
+            <path
+                d="M0 0L10 5L0 10Z"
+                fill="#c6ccd4"
+            />
+        </marker>
+
+        <marker
+            id="push-in-arrow"
+            viewBox="0 0 10 10"
+            refX="8"
+            refY="5"
+            markerWidth="5"
+            markerHeight="5"
+            orient="auto"
+        >
+            <path
+                d="M0 0L10 5L0 10Z"
+                fill="#a8b0bc"
+            />
+        </marker>
+
+        <clipPath id="push-in-world">
+            <rect
+                x="24"
+                y="58"
+                width="222"
+                height="142"
+            />
+        </clipPath>
+
+        <clipPath id="push-in-image">
+            <rect
+                x="264"
+                y="64"
+                width="192"
+                height="108"
+                rx="6"
+            />
+        </clipPath>
+    </defs>
+
+
+    <rect
+        width="480"
+        height="220"
+        rx="10"
+        fill="#fbfbfc"
+    />
+
+    <text class="math" x="20" y="26" text-anchor="start" xml:space="preserve"><tspan y="26">p(t) = p</tspan><tspan y="29.2" font-size="7">0</tspan><tspan y="26"> + v t e</tspan><tspan y="29.2" font-size="7">x</tspan><tspan y="26">,  v </tspan><tspan y="26" class="upright">&gt; 0</tspan></text>
+    <text class="math" x="20" y="42" text-anchor="start" xml:space="preserve"><tspan y="42">R(t) = R</tspan><tspan y="45.2" font-size="7">0</tspan><tspan y="42">,  f = f</tspan><tspan y="45.2" font-size="7">0</tspan></text>
+
+    
+        <text class="math" x="44" y="76" text-anchor="start" xml:space="preserve"><tspan y="76">π</tspan><tspan y="79.2" font-size="7">xy</tspan><tspan y="76">,  ⊙z</tspan></text>
+
+        <g clip-path="url(#push-in-world)">
+            <path d="M24 172H246" stroke="#eaedf1"/>
+            
+            
+        <g class="ghost" transform="translate(0 0)">
+            
+        <polygon
+            class="cone"
+            points="79,151 239.1,111.08 239.1,190.92"
+        />
+
+        <g class="cam">
+            
+        <rect x="34" y="138" width="36" height="27" rx="4"/>
+        <rect x="70" y="144.5" width="9" height="13" rx="1.5"/>
+    
+        </g>
+    
+            
+        <line
+            x1="79"
+            y1="151"
+            x2="239.1"
+            y2="151"
+        />
+    
+        </g>
+
+        <g transform="translate(0 0)">
+            <animateTransform
+                attributeName="transform"
+                type="translate"
+                values="0 0;90 0;90 0"
+                keyTimes="0;0.75;1"
+                calcMode="spline"
+                keySplines="0.4 0 0.2 1;0 0 1 1"
+                dur="6s"
+                repeatCount="indefinite"
+            />
+            
+        <polygon
+            class="cone"
+            points="79,151 239.1,111.08 239.1,190.92"
+        />
+
+        <g class="cam">
+            
+        <rect x="34" y="138" width="36" height="27" rx="4"/>
+        <rect x="70" y="144.5" width="9" height="13" rx="1.5"/>
+    
+        </g>
+    
+        </g>
+    
+            <text class="math" x="100" y="86" text-anchor="start" xml:space="preserve"><tspan y="86">θ = 2 </tspan><tspan y="86" class="upright">arctan</tspan><tspan y="86">(d/2f)</tspan></text>
+
+        <line
+            class="axis"
+            x1="79"
+            y1="186"
+            x2="169"
+            y2="186"
+            marker-start="url(#push-in-dim)"
+            marker-end="url(#push-in-dim)"
+        />
+    
+<text class="math" x="124" y="182" text-anchor="middle" xml:space="preserve"><tspan y="182">Δx = </tspan><tspan y="182" class="upright">‖</tspan><tspan y="182">v</tspan><tspan y="182" class="upright">‖</tspan><tspan y="182">t</tspan></text>
+            
+    <g fill="#3b4252">
+        <circle cx="196" cy="125" r="6.5"/>
+        <rect x="189.5" y="132" width="13" height="40" rx="5"/>
+    </g>
+
+        </g>
+
+        
+            <path class="axis" d="M34 200H240" marker-end="url(#push-in-arrow)"/>
+            <text class="math" x="246" y="204" text-anchor="start" xml:space="preserve"><tspan y="204">x</tspan></text>
+
+            <path class="axis" d="M34 200V62" marker-end="url(#push-in-arrow)"/>
+            <text class="math" x="34" y="54" text-anchor="middle" xml:space="preserve"><tspan y="54">y</tspan></text>
+        
+    
+
+    
+    <text class="math" x="264" y="54" text-anchor="start" xml:space="preserve"><tspan y="54">Π</tspan></text>
+
+    <rect
+        x="264"
+        y="64"
+        width="192"
+        height="108"
+        rx="6"
+        fill="#eef1f5"
+        stroke="#d5dae0"
+    />
+
+    <g clip-path="url(#push-in-image)">
+        
+        <g transform="translate(360 168)">
+            
+        <g class="ghost" transform="scale(0.45)">
+            
+    <g fill="#3b4252">
+        <circle cx="0" cy="-40" r="7"/>
+        <rect x="-7" y="-33" width="14" height="33" rx="5"/>
+    </g>
+
+            
+        </g>
+
+        <g transform="scale(0.45)">
+            <animateTransform
+                attributeName="transform"
+                type="scale"
+                values="0.45;1;1"
+                keyTimes="0;0.75;1"
+                calcMode="spline"
+                keySplines="0.4 0 0.2 1;0 0 1 1"
+                dur="6s"
+                repeatCount="indefinite"
+            />
+            
+    <g fill="#3b4252">
+        <circle cx="0" cy="-40" r="7"/>
+        <rect x="-7" y="-33" width="14" height="33" rx="5"/>
+    </g>
+
+        </g>
+    
+        </g>
+    
+    </g>
+
+    <text class="math" x="264" y="188" text-anchor="start" xml:space="preserve"><tspan y="188">s(t) ∝ |x</tspan><tspan y="191.2" font-size="7">s</tspan><tspan y="188"> − p</tspan><tspan y="191.2" font-size="7">x</tspan><tspan y="188">(t)|</tspan><tspan y="184.8" font-size="7">−1</tspan></text>
+
+</svg>

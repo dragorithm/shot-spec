@@ -1,0 +1,71 @@
+['push-in']
+id = 1
+displayName = 'Push in'
+generate = 'src/tool/camera-movement.cjs'
+localPath = 'static/camera-movement/1.push-in.svg'
+
+['pull-out']
+id = 2
+displayName = 'Pull out'
+generate = 'src/tool/camera-movement.cjs'
+localPath = 'static/camera-movement/2.pull-out.svg'
+
+['pan-right']
+id = 3
+displayName = 'Pan right'
+generate = 'src/tool/camera-movement.cjs'
+localPath = 'static/camera-movement/3.pan-right.svg'
+
+['pan-left']
+id = 4
+displayName = 'Pan left'
+generate = 'src/tool/camera-movement.cjs'
+localPath = 'static/camera-movement/4.pan-left.svg'
+
+['tilt-up']
+id = 5
+displayName = 'Tilt up'
+generate = 'src/tool/camera-movement.cjs'
+localPath = 'static/camera-movement/5.tilt-up.svg'
+
+['tilt-down']
+id = 6
+displayName = 'Tilt down'
+generate = 'src/tool/camera-movement.cjs'
+localPath = 'static/camera-movement/6.tilt-down.svg'
+
+['truck-right']
+id = 7
+displayName = 'Truck right'
+generate = 'src/tool/camera-movement.cjs'
+localPath = 'static/camera-movement/7.truck-right.svg'
+
+['truck-left']
+id = 8
+displayName = 'Truck left'
+generate = 'src/tool/camera-movement.cjs'
+localPath = 'static/camera-movement/8.truck-left.svg'
+
+['pedestal-up']
+id = 9
+displayName = 'Pedestal up'
+generate = 'src/tool/camera-movement.cjs'
+localPath = 'static/camera-movement/9.pedestal-up.svg'
+
+['pedestal-down']
+id = 10
+displayName = 'Pedestal down'
+generate = 'src/tool/camera-movement.cjs'
+localPath = 'static/camera-movement/10.pedestal-down.svg'
+
+['roll-clockwise']
+id = 11
+displayName = 'Roll clockwise'
+generate = 'src/tool/camera-movement.cjs'
+localPath = 'static/camera-movement/11.roll-clockwise.svg'
+
+['roll-counterclockwise']
+id = 12
+displayName = 'Roll counterclockwise'
+generate = 'src/tool/camera-movement.cjs'
+localPath = 'static/camera-movement/12.roll-counterclockwise.svg'
