@@ -7,6 +7,13 @@
         "semi": false,
         "singleQuote": true
       }
+    },
+    {
+      "files": "*.md",
+      "options": {
+        "printWidth": 140,
+        "proseWrap": "always"
+      }
     }
   ]
 }
