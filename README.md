@@ -1,46 +1,34 @@
-# License
+# README
 
-## Documentation and diagrams
+## License
 
-The textual content of this repository, together with the diagrams generated
-into `static/camera-movement/`, is licensed under the
-[Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
-The full legal code is quoted verbatim in [COPYING](COPYING).
+This repository's documentation is licensed under CC BY 4.0, and its code and metadata under Apache 2.0. The two are kept on separate
+licenses to avoid conflicts.
 
-You are free to share and adapt this content for any purpose, including
-commercially, provided that you give appropriate credit, link to the
-license, and indicate whether changes were made.
+Some images under `static/` (half-dragon, staff, forest) are third-party assets. They are not owned by this project and are not covered by
+CC BY 4.0 or Apache 2.0.
 
-## Code
+Their authors, sources, licenses, and changes are recorded in [static/index.origin.toml](static/index.origin.toml).
 
-The code in `src/` and `test/`, together with the package metadata in
-`package.json`, is licensed under the
-[Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
-The full legal text is quoted verbatim in [LICENSE-APACHE](LICENSE-APACHE).
+The file itself is metadata licensed under Apache 2.0, and the licenses it records apply only to the corresponding assets.
 
-Creative Commons recommends against using its licenses for software: they
-say nothing about source distribution or patent rights and are not
-compatible with the major software licenses. Keeping the documentation and
-the code on separate licenses avoids that mismatch.
+### CC BY 4.0
 
-## Third-party assets
+This repository's text and `static/camera-movement/` diagrams are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The full legal code is in [COPYING](COPYING).
 
-The images in `static/` are not owned by this project and are not licensed
-under CC BY 4.0. They are AI-generated adaptations of CC BY 3.0 artwork and
-remain under the licenses below. Details are recorded in
-[static/index.origin.toml](static/index.origin.toml).
+You are free to share and adapt this content for any purpose, including commercially. You must give appropriate credit, link to the license,
+and indicate whether changes were made.
 
-### half-dragon (dragon-kin-16x18)
+### Apache 2.0
 
-- Original art: Charles Gabriel (original art for OpenGameArt.org)
-- Adaptation / publisher: [JoshMckay](https://opengameart.org/users/joshmckay)
-- Source: <https://opengameart.org/content/half-dragon-16x18>
-- License: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/legalcode.en)
-- Changes: AI-generated adaptations based on the original artwork.
+The code in `src/` and `test/` is licensed under [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). The metadata in `package.json`
+and the `*.toml` metadata files under `static/` are licensed under the same terms.
 
-### staff (staff-2)
+The full legal text is in [LICENSE-APACHE](LICENSE-APACHE).
 
-- Author: [Ironthunder](https://opengameart.org/users/ironthunder)
-- Source: <https://opengameart.org/content/staff-2>
-- License: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/legalcode.en)
-- Changes: AI-generated adaptations based on the original artwork.
+You are free to share and adapt this code for any purpose, provided that you give appropriate credit and link to the license. The license
+also grants patent rights, which terminate automatically if you bring a patent suit against this project.
+
+Creative Commons recommends against using its licenses for software: they say nothing about source distribution or patent rights. They are
+also not compatible with the major software licenses. Keeping the documentation and the code on separate licenses avoids that mismatch.
